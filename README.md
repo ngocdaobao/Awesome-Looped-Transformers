@@ -503,6 +503,7 @@ An additional paper from the repository’s reading list examines how the choice
 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
+| [A Survey of Looped Transformers](https://doi.org/10.6084/m9.figshare.35397742) | 2026 | Preprint |
 | [Dense Supervision Is Not Enough: The Readout Blind Spot in Looped Language Models](https://arxiv.org/abs/2606.24898) | 2026 | arXiv |
 
 ## Citation
