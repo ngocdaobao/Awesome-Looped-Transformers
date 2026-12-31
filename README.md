@@ -452,6 +452,7 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
+| [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794) | 2026 | arXiv |
 | [Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models](https://arxiv.org/pdf/2605.07721) | 2026 | arXiv |
 | [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
 | [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
